@@ -1,0 +1,22 @@
+{
+  "name": "Budgetline",
+  "short_name": "Budgetline",
+  "description": "세출예산 편성·집행·이월·불용 대장을 여덟 신호로 판정해 편성 근거·집행 계획·예산 초과·이월 요건·전용 범위·불용 사유·결산 명시의 빈 자리를 짚습니다.",
+  "start_url": "./",
+  "display": "standalone",
+  "background_color": "#f4f0e6",
+  "theme_color": "#1f3a5f",
+  "lang": "ko",
+  "icons": [
+    {
+      "src": "assets/icon-192.png",
+      "sizes": "192x192",
+      "type": "image/png"
+    },
+    {
+      "src": "assets/icon-512.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}

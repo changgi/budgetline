@@ -1,0 +1,6 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 64 64" role="img" aria-label="Budgetline">
+<rect width="64" height="64" rx="13" fill="#1f3a5f"/>
+<path d="M17 20h30M17 32h30M17 44h17" stroke="#e0e6ef" stroke-width="3" stroke-linecap="round"/>
+<circle cx="48" cy="45" r="9" fill="#a5502a"/>
+<path d="M48 40v10M45 42.4h4.4a1.8 1.8 0 010 3.6H46.6a1.8 1.8 0 000 3.6H51" stroke="#f4e2d8" stroke-width="1.7" fill="none" stroke-linecap="round"/>
+</svg>
